@@ -1,0 +1,1 @@
+<a href="https://github.com/Fixiki/mobile/wiki"> << Назад на главную</a>
